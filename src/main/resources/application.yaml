@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: OwnWebBackend
+  ai:
+    openai:
+      api-key: sk-69df5af2a707464f8a4a6dc0ade023f1
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      chat:
+        options:
+          model: qwen-turbo
+
+server:
+  port: 10000  # render ???????
