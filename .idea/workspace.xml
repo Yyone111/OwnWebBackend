@@ -7,9 +7,6 @@
     <list default="true" id="b404c89f-b61d-4707-ae6d-8e085111194f" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/yy/controller/ChatController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/yy/controller/ChatController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/yy/controller/ChatController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/yy/controller/ChatController.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,6 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Yyone111"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Yyone111/OwnWebBackend",
+    "accountId": "5d3fe74d-286d-44f9-8a05-c11ce8f6e447"
+  }
+}]]></component>
   <component name="KubernetesApiPersistence">{}</component>
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
@@ -114,6 +123,7 @@
       <workItem from="1776950598317" duration="96000" />
       <workItem from="1776950729604" duration="1516000" />
       <workItem from="1776952653108" duration="1571000" />
+      <workItem from="1776955287843" duration="150000" />
     </task>
     <servers />
   </component>
