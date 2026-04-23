@@ -17,7 +17,7 @@ public class ChatController {
         this.chatClient = chatClient;
     }
 
-    @PostMapping(value = "/chat", produces = "text/event-stream")
+    @PostMapping("/chat")
     public Flux<String> chat(@RequestParam String prompt) {
         return chatClient.prompt()
                 .user(prompt)
