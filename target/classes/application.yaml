@@ -9,3 +9,5 @@ spring:
         options:
           model: qwen-turbo
 
+server:
+  port: 8080
